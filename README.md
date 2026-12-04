@@ -15,5 +15,5 @@ Some tools I made:
 ## Daily Check-in 🗓
 
 <p align="center">
-  <img alt="Daily Check-in 2026-11-27" src="./assets/checkin/latest.png?v=20261127" width="320" />
+  <img alt="Daily Check-in 2026-12-04" src="./assets/checkin/latest.png?v=20261204" width="320" />
 </p>
